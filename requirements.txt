@@ -1,0 +1,19 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-openai>=0.0.8
+langchain-core>=0.1.0
+langchain-community>=0.1.0
+pydantic>=2.0.0
+
+# PDF processing
+PyMuPDF>=1.23.0
+pymupdf4llm>=0.0.10
+
+# Data processing
+pandas>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Additional utilities
+pathlib>=1.0.0
